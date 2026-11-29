@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Aaditya</title>
+    <link href="style.css" type="text/css" rel="stylesheet">
+    <!-- small icon shown in the browser tab -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <!-- icon used when someone saves the site to their iPhone home screen -->
+    <link rel="apple-touch-icon" href="images/favicon.png">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">AADITYA</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">About</a></li>
+                    <li><a href="resume.html" class="active">Resume</a></li>
+                    <li><a href="articles.html">Articles</a></li>
+                    <li><a href="bookshelf.html">Bookshelf</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <h1>Resume</h1>
+
+        <!-- ========== EDUCATION ========== -->
+        <h2>Education</h2>
+        <hr>
+
+        <!-- Dates: replace "Mon YYYY" with e.g. "Sep 2023". Use "Present" for a current role. -->
+
+        <!-- Each school/job is its own "entry" block.
+             Lists can't go inside <p>, so each entry uses a <div> instead. -->
+        <div class="entry">
+            <div class="entry-head">
+                <h3>University of Amsterdam</h3>
+                <span class="place">Amsterdam, Netherlands</span>
+            </div>
+            <div class="role-line">
+                <p class="role">BSc Economics and Business Economics</p>
+                
+            </div>
+            <ul>
+                <li>Coursework
+                    <!-- a nested list goes INSIDE the parent <li> -->
+                    <ul>
+                        <li>Business Analytics, Econometrics, Machine Learning, Macroeconomics 2, Monetary and Fiscal Policy</li>
+                    </ul>
+                </li>
+                <li>Thesis: The Impact of Inflation Expectations on Fiscal Multiplier at Zero Lower Bound</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-head">
+                <h3>Cheshire Academy</h3>
+                <span class="place">Cheshire, CT, United States</span>
+            </div>
+            <div class="role-line">
+                <p class="role">High School Diploma</p>
+                
+            </div>
+        </div>
+
+        <!-- ========== EXPERIENCE ========== -->
+        <h2>Experience</h2>
+        <hr>
+
+        <div class="entry">
+            <div class="entry-head">
+                <h3>Elsevier (RELX)</h3>
+                <span class="place">Amsterdam, Netherlands</span>
+            </div>
+
+            <div class="role-line">
+                <p class="role">Knowledge Base and Chatbot Intern</p>
+                <span class="dates">Sep 2026 &ndash; Present</span>
+            </div>
+            <ul>
+                <li>Building an internal chatbot using Microsoft Copilot Studio with strategies for RAG and evaluation</li>
+                <li>Developed email automation workflow using Power Automate to allow users to send emails through the chat interface</li>
+            </ul>
+
+            <div class="role-line">
+                <p class="role">Data and Market Analysis Intern</p>
+                <span class="dates">Oct 2025 &ndash; Aug 2026</span>
+            </div>
+            <ul>
+                <li>Analyzed customer purchase and product usage data of prospects to identify demand</li>
+                <li>Segmented customers through machine learning algorithms to identify patterns
+                     and support account managers and marketing team to generate future pipeline</li>
+                <li>Developed subscription revenue forecasts, financial target allocations, and financial performance 
+                    analysis</li>
+                <li>Delivered actionable insights through PowerBI visualizations and presentations 
+                    to editorial and upper management stakeholders.</li>
+                <li>Automated recurring reports using Python, Power Query, and dyanmic Excel formulas
+                </li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-head">
+                <h3>SIB Amsterdam | Dutch United Nations Student Association</h3>
+                <span class="place">Amsterdam, Netherlands</span>
+            </div>
+
+            <div class="role-line">
+                <p class="role">Treasurer</p>
+                <span class="dates">July 2022 &ndash; Aug 2023</span>
+            </div>
+            <ul>
+                <li>Managed financial records and ensured compliance with internal bookkeeping standards</li>
+                <li>Executed and monitored outgoing payments, including wire transfers and SEPA payments</li>
+                <li>Coordinated with ambassadors, embassy officials, and international organizations to organize events</li>
+                <li>Verified supporting documentation for all payments and produced financial reports and budget analysis for internal auditors</li>
+                <li>Inspected and advised committees on viability and financial risk associated with events before approval</li>
+                
+            </ul>
+
+            <div class="role-line">
+                <p class="role">Audit Committee</p>
+                <span class="dates">Sep 2023 &ndash; Aug 2026</span>
+            </div>
+            <ul>
+                <li>Reviewed and verified proposed event and trip budgets before granting formal committee approval</li>
+                <li>Assessed financial risk and advised treasurer on situations threatening the association's financial stability</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-head">
+                <h3>Study Association Sefa</h3>
+                <span class="place">Amsterdam, Netherlands</span>
+            </div>
+
+            <div class="role-line">
+                <p class="role">Treasurer of International Development Project</p>
+                <span class="dates">Oct 2022 &ndash; Sep 2023</span>
+            </div>
+            <ul>
+                <li>Conducted research and interviews to evaluate microfinance institutions (Cajas) serving the local communities in Ecuador</li>
+                <li>Developed financial strategies to improve profitability and sustainability of Cajas</li>
+                <li>Organized fundraising events, securing $1,000 to support the local communities</li>
+                <li>Managed the financial documentation, tracked cash flows, and prepared budgets</li>
+            </ul>
+        </div>
+
+        <!-- ========== SKILLS ========== -->
+        <h2>Skills</h2>
+        <hr>
+
+        <!-- Each row has ONE <td> holding a list of tags, so rows with
+             3 items and rows with 4 items still line up neatly. -->
+        <table class="skills">
+            <tr>
+                <th scope="row">Programming Languages</th>
+                <td><ul class="tags"><li>Python (pandas, NumPy)</li><li>SQL</li></ul></td>
+            </tr>
+            <tr>
+                <th scope="row">Analytics and Visualization</th>
+                <td><ul class="tags"><li>Excel (PivotTables, Power Query)</li><li>Tableau</li><li>Power BI</li></ul></td>
+            </tr>
+            <tr>
+                <th scope="row">Tools and Environments</th>
+                <td><ul class="tags">
+                    <li>Git</li>
+                    <li>PostgreSQL</li>
+                    <li>macOS Terminal</li>
+                    <li>Snowflake</li>
+                    <li>Airtable</li>
+                    <li>Stata</li>
+                </ul></td>
+            </tr>
+            <tr>
+                <th scope="row">Design</th>
+                <td><ul class="tags"><li>Adobe Photoshop</li>
+                    <li>Adobe Illustrator</li>
+                    <li>Adobe Premiere Pro</li>
+                    <li>GIMP</li></ul></td>
+            </tr>
+            <tr>
+                <th scope="row">Spoken Languages</th>
+                <td><ul class="tags"><li>English</li><li>Hindi</li><li>Spanish</li></ul></td>
+            </tr>
+            <tr>
+                <th scope="row">Hobbies</th>
+                <td><ul class="tags"><li>Reading</li>
+                    <li>Strength Training</li>
+                    <li>Running</li>
+                    <li>Anime</li>
+                </ul></td>
+            </tr>
+        </table>
+    </main>
+
+    <footer class="site-footer">
+        <p class="credits">designed and built by aaditya &copy; 2026</p>
+    </footer>
+
+</body>
+</html>

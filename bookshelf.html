@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookshelf - Aaditya</title>
+    <link href="style.css" type="text/css" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">AADITYA</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">About</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="articles.html">Articles</a></li>
+                    <li><a href="bookshelf.html" class="active">Bookshelf</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container section">
+        <h1>Bookshelf</h1>
+        <p class="lead">Books that shaped how I think about economics, people, and stories.</p>
+
+        <div class="shelf-bar">
+            <!-- update this number by hand as you finish books -->
+            <span class="stat"><strong>22</strong> books read in 2026</span>
+            <!-- TODO: replace # with your Goodreads profile link -->
+            <!-- target="_blank" opens the link in a new tab -->
+            <a href="https://www.goodreads.com/user/show/155003218-aaditya-yadav" class="button" target="_blank" rel="noopener noreferrer">Follow me on Goodreads &rarr;</a>
+        </div>
+
+        <!--
+            HOW TO ADD A BOOK
+            1. Copy one <li class="book"> ... </li> block into the right section.
+            2. Change the title (it appears in 3 places), author and takeaway.
+            3. Save the cover as images/books/book-name.jpg (lowercase, hyphens).
+               No cover yet? The colored placeholder shows instead.
+        -->
+
+        <section id="favorites">
+            <h2>Favorites</h2>
+            <hr>
+            <ul class="book-grid">
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">Demon in White</span>
+                        <img src="images/books/demon-in-white.jpg" alt="Cover of Demon in White" onerror="this.remove()">
+                    </div>
+                    <h3>Demon in White</h3>
+                    <p class="author">Christopher Ruocchio</p>
+                    <p class="takeaway">&ldquo;The Golden Age ended because men forgot philosophy in their pursuit of knowledge. 
+                        They traded a love of wisdom for progress, and it destroyed them...The ancient Christians were right to
+                        name pride the greatest of man’s sins.&rdquo;</p>
+                </li>
+
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">Golden Son</span>
+                        <img src="images/books/golden-son.jpg" alt="Cover of Golden Son" onerror="this.remove()">
+                    </div>
+                    <h3>Golden Son</h3>
+                    <p class="author">Pierce Brown</p>
+                    <p class="takeaway">&ldquo;Friendships take mintures to make, moments to break, years to repair.&rdquo;</p>
+                    <p class="takeaway">&ldquo;Home isn't where you're from, it's where you find light when all grows dark.&rdquo;</p>
+                    
+                </li>
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">Meditations</span>
+                        <img src="images/books/meditations.jpg" alt="Cover of Meditations" onerror="this.remove()">
+                    </div>
+                    <h3>Meditations</h3>
+                    <p class="author">Marcus Aurelius</p>
+                    <p class="takeaway">&ldquo;I have often wondered how it is that every man loves himself more 
+                        than all the rest of men, but yet sets less value on his own opinion of 
+                        himself than on the opinion of others.&rdquo;</p>
+                </li>
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">Shoe Dog</span>
+                        <img src="images/books/shoe-dog.jpg" alt="Cover of Shoe Dog" onerror="this.remove()">
+                    </div>
+                    <h3>Shoe Dog</h3>
+                    <p class="author">Phil Knight</p>
+                    <p class="takeaway">&ldquo;Beating the competition is relatively easy. 
+                        Beating yourself is a never-ending commitment.&rdquo;</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="fantasy">
+            <h2>Fantasy &amp; Science Fiction</h2>
+            <hr>
+            <ul class="book-grid">
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">Words of Radiance</span>
+                        <img src="images/books/words-of-radiance.jpg" alt="Cover of Words of Radiance" onerror="this.remove()">
+                    </div>
+                    <h3>Words of Radiance</h3>
+                    <p class="author">Brandon Sanderson</p>
+                    <p class="takeaway">&ldquo;Honor is dead. But I’ll see what I can do.&rdquo;</p>
+                </li>
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">Dune Messiah</span>
+                        <img src="images/books/dune-messiah.jpg" alt="Cover of Dune Messiah" onerror="this.remove()">
+                    </div>
+                    <h3>Dune Messiah</h3>
+                    <p class="author">Frank Herbet</p>
+                    <p class="takeaway">&ldquo;Truth suffers too much analysis.&rdquo;</p>
+                </li>
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">Dungeon Crawler Carl</span>
+                        <img src="images/books/dungeon-crawler-carl.jpg" alt="Cover of Dungeon Crawler Carl" onerror="this.remove()">
+                    </div>
+                    <h3>Dungeon Crawler Carl</h3>
+                    <p class="author">Matt Dinniman</p>
+                    <p class="takeaway">&ldquo;Goddamnit Donut!.&rdquo;</p>
+                </li>
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">Royal Assassin</span>
+                        <img src="images/books/royal-assassin.jpg" alt="Cover of Royal Assassin" onerror="this.remove()">
+                    </div>
+                    <h3>Royal Assassin</h3>
+                    <p class="author">Robin Hobb</p>
+                    <p class="takeaway">&ldquo;Feelings just are.&rdquo;</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="nonfiction">
+            <h2>Non-Fiction</h2>
+            <hr>
+            <ul class="book-grid">
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">The Almanack of Naval Ravikant</span>
+                        <img src="images/books/almanack-of-naval-ravikant.jpg" alt="Cover of The Almanack of Naval Ravikant" onerror="this.remove()">
+                    </div>
+                    <h3>The Almanack of Naval Ravikant</h3>
+                    <p class="author">Eric Jorgenson</p>
+                    <p class="takeaway">&ldquo;The three big ones in life are wealth, health, and happiness. 
+                        We pursue them in that order, but their importance is reverse.&rdquo;</p>
+                </li>
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">Ego Is the Enemy</span>
+                        <img src="images/books/ego-is-the-enemy.jpg" alt="Cover of Ego Is the Enemy" onerror="this.remove()">
+                    </div>
+                    <h3>Ego Is the Enemy</h3>
+                    <p class="author">Ryan Holiday</p>
+                    <p class="takeaway">&ldquo;There’s no one to perform for. There is just work to be done and 
+                        lessons to be learned, in all that is around us.&rdquo;</p>
+                </li>
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">No Rules Rules</span>
+                        <img src="images/books/no-rules-rules.jpg" alt="Cover of No Rules Rules" onerror="this.remove()">
+                    </div>
+                    <h3>No Rules Rules</h3>
+                    <p class="author">Reed Hastings &amp; Erin Meyer</p>
+                    <p class="takeaway">&ldquo;Lead with context, not control.&rdquo;</p>
+                </li>
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">Steve Jobs</span>
+                        <img src="images/books/steve-jobs.jpg" alt="Cover of Steve Jobs" onerror="this.remove()">
+                    </div>
+                    <h3>Steve Jobs</h3>
+                    <p class="author">Walter Isaacson</p>
+                    <p class="takeaway">&ldquo;People who know what they’re talking about don’t need PowerPoint.&rdquo;</p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="fiction">
+            <h2>Fiction</h2>
+            <hr>
+            <ul class="book-grid">
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">The Remains of the Day</span>
+                        <img src="images/books/remains-of-the-day.jpg" alt="Cover of The Remains of the Day" onerror="this.remove()">
+                    </div>
+                    <h3>The Remains of the Day</h3>
+                    <p class="author">Kazuo Ishiguro</p>
+                    <p class="takeaway">&ldquo;I can’t even say I made my own mistakes.&rdquo;</p>
+                </li>
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">The Adventures of Huckleberry Finn</span>
+                        <img src="images/books/the-adventures-of-huck-finn.jpg" alt="Cover of The Adventures of Huckleberry Finn" onerror="this.remove()">
+                    </div>
+                    <h3>The Adventures of Huckleberry Finn</h3>
+                    <p class="author">Mark Twain</p>
+                    <p class="takeaway">&ldquo;All right, then, I’ll go to hell.&rdquo;</p>
+                </li>
+
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">The Great Gatsby</span>
+                        <img src="images/books/the-great-gatsby.jpg" alt="Cover of The Great Gatsby" onerror="this.remove()">
+                    </div>
+                    <h3>The Great Gatsby</h3>
+                    <p class="author">F. Scott Fitzgerald</p>
+                    <p class="takeaway">&ldquo;An extraordinary gift for hope.&rdquo;</p>
+                </li>
+
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">To Kill a Mockingbird</span>
+                        <img src="images/books/to-kill-a-mockingbird.jpg" alt="Cover of To Kill a Mockingbird" onerror="this.remove()">
+                    </div>
+                    <h3>To Kill a Mockingbird</h3>
+                    <p class="author">Harper Lee</p>
+                    <p class="takeaway">&ldquo;People generally see what they look for.&rdquo;</p>
+                </li>
+            </ul>
+        </section>
+
+
+        <section id="manga">
+            <h2>Light Novels and Manga</h2>
+            <hr>
+            <ul class="book-grid">
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">Re:Zero</span>
+                        <img src="images/books/re-zero.jpg" alt="Cover of Re:Zero" onerror="this.remove()">
+                    </div>
+                    <h3>Re:Zero</h3>
+                    <p class="author">Tappei Nagatsuki</p>
+                    <p class="takeaway">&ldquo;I have no strength, but I want it all. I have no knowledge, 
+                        but all I do is dream. There's nothing I can do, but I struggle in vain!&rdquo;</p>
+                    
+                </li>
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">Mushoku Tensei</span>
+                        <img src="images/books/mushoku-tensei.jpg" alt="Cover of Mushoku Tensei" onerror="this.remove()">
+                    </div>
+                    <h3>Mushoku Tensei</h3>
+                    <p class="author">Rifujin na Magonote</p>
+                    <p class="takeaway">&ldquo;The gratitude you feel when somebody pulls you up...&rdquo;</p>
+                </li>
+
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">Fullmetal Alchemist</span>
+                        <img src="images/books/fullmetal-alchemist.jpg" alt="Cover of Fullmetal Alchemist" onerror="this.remove()">
+                    </div>
+                    <h3>Fullmetal Alchemist</h3>
+                    <p class="author">Hiromu Arakawa</p>
+                    <p class="takeaway">&ldquo;There’s no such thing as a painless lesson—they just don’t exist.
+                        Sacrifices are necessary. You can’t gain anything without losing something first.&rdquo;</p>
+                </li>
+
+                <li class="book">
+                    <div class="cover">
+                        <span class="cover-title">Haikyu!!</span>
+                        <img src="images/books/haikyu.jpg" alt="Cover of Haikyu!!" onerror="this.remove()">
+                    </div>
+                    <h3>Haikyu!!</h3>
+                    <p class="author">Haruichi Furudate</p>
+                    <p class="takeaway">&ldquo;Talent is something you make bloom.&rdquo;</p>
+                    <p class="takeaway">&ldquo;I’m basically built from my daily routine.&rdquo;</p>
+
+
+                    
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p class="credits">designed and built by aaditya &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
